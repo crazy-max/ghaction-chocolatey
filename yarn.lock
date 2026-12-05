@@ -718,7 +718,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^24.19.3":
+"@types/node@npm:^24.19.4":
   version: 24.19.4
   resolution: "@types/node@npm:24.19.4"
   dependencies:
@@ -1045,16 +1045,16 @@ __metadata:
     "@actions/core": "npm:^3.0.1"
     "@actions/exec": "npm:^3.0.0"
     "@eslint/js": "npm:^10.0.1"
-    "@types/node": "npm:^24.19.3"
+    "@types/node": "npm:^24.19.4"
     "@typescript-eslint/eslint-plugin": "npm:^8.74.0"
     "@typescript-eslint/parser": "npm:^8.74.0"
     esbuild: "npm:^0.28.2"
-    eslint: "npm:^10.15.0"
-    eslint-config-prettier: "npm:^10.1.8"
+    eslint: "npm:^10.16.0"
+    eslint-config-prettier: "npm:^10.1.9"
     eslint-plugin-prettier: "npm:^5.5.7"
     generate-license-file: "npm:^4.2.5"
-    globals: "npm:^17.14.0"
-    prettier: "npm:^3.10.1"
+    globals: "npm:^17.15.0"
+    prettier: "npm:^3.10.2"
     typescript: "npm:~6.0.3"
   languageName: unknown
   linkType: soft
@@ -1309,7 +1309,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-prettier@npm:^10.1.8":
+"eslint-config-prettier@npm:^10.1.9":
   version: 10.1.9
   resolution: "eslint-config-prettier@npm:10.1.9"
   peerDependencies:
@@ -1366,7 +1366,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint@npm:^10.15.0":
+"eslint@npm:^10.16.0":
   version: 10.16.0
   resolution: "eslint@npm:10.16.0"
   dependencies:
@@ -1598,7 +1598,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globals@npm:^17.14.0":
+"globals@npm:^17.15.0":
   version: 17.15.0
   resolution: "globals@npm:17.15.0"
   checksum: 10/0051f5dfa091565380670fe3654eb062cc98b2db78855587d92489c9693d4b71fab107d26bee3951fffa65551d6afccfe16f8e66cd2859f05d813840c1dfbc07
@@ -2326,7 +2326,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:^3.10.1":
+"prettier@npm:^3.10.2":
   version: 3.10.2
   resolution: "prettier@npm:3.10.2"
   bin:
